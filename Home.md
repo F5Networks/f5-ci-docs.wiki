@@ -11,4 +11,5 @@ Master is considered the version of record (aka, the 'stable' version). All cont
 ## Review:
 All work should be done in your fork. When you're ready to add your work to this repo, open a pull request. Assign at least one member of the team to review the PR by `@` mentioning them in your PR comment and/or assigning the PR to that person.
 
+## Style, Voice, Tools, etc.
 Consult the [F5 Open Source Documentation Style Guide](http://f5-openstack-docs.readthedocs.io/en/latest/style_guide.html) if you have any questions about voice, style, tools, etc. 
