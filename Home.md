@@ -14,9 +14,12 @@ Once contributions have been reviewed and merged into the master branch here, me
 ## Review:
 All work should be done in your fork. When you're ready to add your work to this repo, open a pull request. Assign at least one member of the team to review the PR by `@` mentioning them in your PR comment and/or assigning the PR to that person.
 
-If you are opening a pull request for a feature that's under development and shouldn't be merged into master yet, assign the 'New feature -- do not merge' label to your PR.
+- You can combine multiple bugfixes into the same PR, as long as each fix is only one commit. Be sure to reference the bug # in the commit message.
+
+- If you are opening a pull request for a feature that's under development and shouldn't be merged into master yet, assign the 'New feature -- do not merge' label to your PR.
 
 ## Style, Voice, Tools, etc.
 
 NOTE: updated link to the style guide coming soon
+
 Consult the [F5 Open Source Documentation Style Guide](#) if you have any questions about voice, style, tools, etc. 
