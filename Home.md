@@ -19,7 +19,7 @@ git push upstream v1
 ## Review
 All work should be done in your fork. When you're ready to add your work to this repo, open a pull request into **master**. Assign at least one member of the @ContainerConnector team to review the PR by `@` mentioning them in your PR comment and/or assigning the PR to that person.
 
-- You can combine multiple bugfixes into the same PR, as long as each fix is only one commit. Be sure to reference the bug # in the commit message.
+You can combine multiple small bugfixes into the same PR. Submit one commit per issue; reference the issue # in the commit message for each fix.
 
 ## Releases
 
