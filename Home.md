@@ -7,12 +7,25 @@ This repository is the home for solution documentation relating to the F5® Cont
 All development should take place in a feature branch in your fork of this repo. Rebase from upstream/master often to ensure your fork is up to date. When you're ready to submit a pull request, `rebase -i` and squash your commits together if you have more than a handful.
 
 ## Branching:
-Master is considered the version of record (aka, the 'stable' version). All content on this branch has been reviewed and is ready for public consumption.
+Master is the version of record (aka, the 'stable' version). All content on this branch has been reviewed and is ready for publication.
 
-Once contributions have been reviewed and merged into the master branch here, merge commits from master should be cherry-picked to the release branch (v1) using `git cherry-pick -m 1`. Project Admins can then `git push upstream <release-branch>` to push the merge commit to the release branch. 
+Cherry-pick bugfixes and solution doc enhancements (i.e., changes that do not introduce content for as-yet-unreleased features) to the release branch (v1) upon merge into master. 
+
+```
+git cherry-pick -m 1 <sha>
+git push upstream v1
+```
+
+## Releases
+
+When new product versions release:
+
+- update the [releases and versioning doc](https://github.com/F5Networks/f5-ci-docs/blob/master/docs/releases_and_versioning.rst)
+- merge the master branch into the release branch (v1) to publish the new content
+- create a new release from the release branch (v1) and indicate the products/versions the release pertains to in the release notes.
 
 ## Review:
-All work should be done in your fork. When you're ready to add your work to this repo, open a pull request. Assign at least one member of the team to review the PR by `@` mentioning them in your PR comment and/or assigning the PR to that person.
+All work should be done in your fork. When you're ready to add your work to this repo, open a pull request. Assign at least one member of the @ContainerConnector team to review the PR by `@` mentioning them in your PR comment and/or assigning the PR to that person.
 
 - You can combine multiple bugfixes into the same PR, as long as each fix is only one commit. Be sure to reference the bug # in the commit message.
 
