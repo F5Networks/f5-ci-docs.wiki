@@ -12,7 +12,7 @@ Master is the version of record (aka, the 'stable' version). All content on this
 All bugfixes and solution doc enhancements (i.e., changes that do not introduce content for as-yet-unreleased features) should be cherry-picked to the release branch (v1) after they are merged into master. 
 
 ```
-git cherry-pick -m 1 <sha>
+git cherry-pick -m 1 <commit>
 git push upstream v1 
 ```
 
