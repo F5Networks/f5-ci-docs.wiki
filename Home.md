@@ -6,6 +6,9 @@ This repository is the home for solution documentation relating to the F5® Cont
 ## Development
 All development should take place in a feature branch in your fork of this repo. Rebase from upstream/master often to ensure your fork is up to date. When you're ready to submit a pull request, `rebase -i` and squash your commits together if you have more than a handful.
 
+### Issues and Labels
+All work should have a corresponding issue. Assign the "**new product feature**" label to issues relating to doc enhancements or additions for unreleased or newly-released features. 
+
 ## Branching
 Master is the version of record (aka, the 'stable' version). All content on this branch has been reviewed and is ready for publication.
 
