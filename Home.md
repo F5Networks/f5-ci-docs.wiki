@@ -12,12 +12,16 @@ All work should have a corresponding issue. Assign the "**new product feature**"
 ## Branching
 Master is the version of record (aka, the 'stable' version). All content on this branch has been reviewed and is ready for publication.
 
-All bugfixes and solution doc enhancements (i.e., changes that do not introduce content for as-yet-unreleased features) should be cherry-picked to the release branch (v1) after they are merged into master. 
+All bugfixes and solution doc enhancements (i.e., changes that do not introduce content for as-yet-unreleased features) should be cherry-picked to the release branch (v1) after they are merged into master. Open a pull request from the release branch in your fork to the upstream release branch. These can be self-merged once tests pass.
 
 ```
-git cherry-pick -m 1 <commit>
-git push upstream v1 
+git cherry-pick -x -m 1 <commit>
+git push origin/v1
 ```
+
+### Content for upcoming releases
+
+Open pull requests for content that cannot be published yet against the pre-release branch for the product. These branches will be updated from master, then merged into master & cherry-picked to the release branch when the product is released.
 
 ## Review
 All work should be done in your fork. When you're ready to add your work to this repo, open a pull request into **master**. Assign at least one member of the @ContainerConnector team to review the PR by `@` mentioning them in your PR comment and/or assigning the PR to that person.
